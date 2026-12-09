@@ -1,0 +1,33 @@
+name: mogmux formula
+
+on:
+  push:
+    paths:
+      - mogmux.rb
+      - .github/workflows/mogmux.yml
+  pull_request:
+    paths:
+      - mogmux.rb
+      - .github/workflows/mogmux.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  formula:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+      - name: Check formula style
+        run: brew style --formula jcpsimmons/tap/mogmux
+      - name: Build tagged release
+        run: brew install --build-from-source jcpsimmons/tap/mogmux
+      - name: Test mogmux CLI and completions
+        run: brew test jcpsimmons/tap/mogmux
+      - name: Audit installed formula
+        run: brew audit --strict jcpsimmons/tap/mogmux

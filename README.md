@@ -1,5 +1,12 @@
 # jcpsimmons Homebrew tap
 
+Install [mogmux](https://github.com/jcpsimmons/mogmux), a configurable multi-agent Zellij workspace with live task titles and floating mission control:
+
+```sh
+brew install jcpsimmons/tap/mogmux
+mog init && mog install
+```
+
 Install [ponysay-rust](https://github.com/jcpsimmons/ponysay-rust), the native
 Rust pony renderer with bundled artwork, quotes and balloon styles:
 
