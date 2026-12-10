@@ -3,8 +3,8 @@ class Mogmux < Formula
 
   desc "Multi-agent Zellij workspace with live task titles and floating mission control"
   homepage "https://github.com/jcpsimmons/mogmux"
-  url "https://github.com/jcpsimmons/mogmux/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "e14640e816b5f993695af86e7666ff970264437eec78973b788ecd16ac96fa74"
+  url "https://github.com/jcpsimmons/mogmux/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "f5969cd55a14af069f2595338c2b4131e108bdb930e4bafdb2ea32d54c0ab068"
   license all_of: ["MIT", "GPL-3.0-or-later"]
 
   depends_on "python@3.14"
