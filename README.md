@@ -1,9 +1,9 @@
 # jcpsimmons Homebrew tap
 
-Install [mogmux](https://github.com/jcpsimmons/mogmux), a configurable multi-agent Zellij workspace with live task titles and floating mission control:
+Install [panemog](https://github.com/jcpsimmons/panemog), a configurable multi-agent Zellij workspace with live task titles and floating mission control:
 
 ```sh
-brew install jcpsimmons/tap/mogmux
+brew install jcpsimmons/tap/panemog
 mog init && mog install
 ```
 
