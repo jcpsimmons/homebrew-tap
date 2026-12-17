@@ -3,8 +3,8 @@ class Panemog < Formula
 
   desc "Multi-agent Zellij workspace with live task titles and floating mission control"
   homepage "https://github.com/jcpsimmons/panemog"
-  url "https://github.com/jcpsimmons/panemog/archive/refs/tags/v0.8.3.tar.gz"
-  sha256 "eacb3845e442575d6bc15bd509ae12b5b82b91e9257452ac8a922d0cb505a23c"
+  url "https://github.com/jcpsimmons/panemog/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "da8e937ddb67397c58c3fae937a980ffe47920e533344677f2832149e044ad18"
   license all_of: ["MIT", "GPL-3.0-or-later"]
 
   depends_on "python@3.14"
